@@ -5,6 +5,8 @@ const emit = defineEmits(["update:modelValue"])
 
 function updateInput(event) {
     const val = event.target.value
+    console.log('val',val);
+    
     emit("update:modelValue", val)
 }
 </script>

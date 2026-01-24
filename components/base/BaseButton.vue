@@ -1,10 +1,19 @@
 <script setup>
 const props = defineProps(["loading", "label"])
+const emit = defineEmits(["onclick"])
+
+const emitClickEvent = () => {
+    console.log("onclick emit")
+
+    // Emit the event, passing the desired data (e.g., the item's ID)
+    emit("onclick",'value')
+}
 </script>
 
 <template>
     <button
         class="flex justify-center bg-blue-500 text-white font-bold py-2 px-4 rounded flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+        @click="emitClickEvent"
         :disabled="loading"
     >
         <svg

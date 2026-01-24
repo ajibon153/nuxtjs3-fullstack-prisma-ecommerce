@@ -91,25 +91,27 @@ npx nuxi module add tailwindcss
 
 Prisma & Postgre
 
--   install prisma by
+- install prisma by
 
 ```bash
-npm i @prisma/nuxt'
+npm i @prisma/nuxt
 
 ```
 
--   add '@prisma/nuxt' on nuxt.config.ts module
+- add '@prisma/nuxt' on nuxt.config.ts module
 
--   For creating prisma folder and schema
+- For creating prisma folder and schema
 
 ```bash
 npm run dev
 ```
 
--   edit .env for database url
-    DATABASE_URL="postgresql://root:root@localhost:5432/nuxt3_ecommerce"
+- database is using local postgree, so make sure the pgadmin is active
 
--   add file utils/script-prisma.ts with the code from here https://www.prisma.io/docs/guides/nuxt
+- edit .env for database url
+  DATABASE_URL="postgresql://root:root@localhost:5432/nuxt3_ecommerce"
+
+- add file utils/script-prisma.ts with the code from here https://www.prisma.io/docs/guides/nuxt
 
 ```bash
 npm install @prisma/client @prisma/adapter-pg pg
@@ -117,9 +119,9 @@ npm install -D prisma @types/pg dotenv tsx
 npx prisma generate
 ```
 
--   or add on package.json "postinstall": "prisma generate",
+- or add on package.json "postinstall": "prisma generate",
 
--   for migrate db schema
+- for migrate db schema
 
 ```bash
 npx prisma migrate dev --name init
